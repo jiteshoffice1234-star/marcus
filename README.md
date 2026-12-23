@@ -296,7 +296,9 @@ https://github.com/jiteshoffice1234-star/marcus/releases
 
 ## Project status & next steps
 
-**Implemented (working end-to-end, 57 tests passing):**
+**Implemented (working end-to-end; the CI workflow runs `flutter analyze` and
+the full test suite — 12 test files across `core/`, `data/`, `domain/` and
+`widgets/` — on every push to main and every pull request):**
 
 - ✅ Flutter app with modular architecture, theme (light/dark), routing,
   error handling, offline-first local storage
